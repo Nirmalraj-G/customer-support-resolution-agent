@@ -1,0 +1,202 @@
+[
+  {
+    "question": "Can I get my money back?",
+    "expected": "refund.md",
+    "sources": [
+      "refund.md",
+      "delivery.md",
+      "status.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "What is the refund cap?",
+    "expected": "refund.md",
+    "sources": [
+      "refund.md",
+      "delivery.md",
+      "status.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "What is the return window?",
+    "expected": "refund.md",
+    "sources": [
+      "status.md",
+      "delivery.md",
+      "refund.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "Can a purchase be refunded twice?",
+    "expected": "refund.md",
+    "sources": [
+      "refund.md",
+      "delivery.md",
+      "status.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "My parcel is delayed",
+    "expected": "delivery.md",
+    "sources": [
+      "delivery.md",
+      "status.md",
+      "cancel.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "The shipment is overdue",
+    "expected": "delivery.md",
+    "sources": [
+      "status.md",
+      "delivery.md",
+      "cancel.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "What if delivery is late?",
+    "expected": "delivery.md",
+    "sources": [
+      "delivery.md",
+      "status.md",
+      "cancel.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "Stop a processing order",
+    "expected": "cancel.md",
+    "sources": [
+      "cancel.md",
+      "status.md",
+      "refund.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "Can I cancel after shipping?",
+    "expected": "cancel.md",
+    "sources": [
+      "cancel.md",
+      "delivery.md",
+      "refund.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "How to request cancellation?",
+    "expected": "cancel.md",
+    "sources": [
+      "cancel.md",
+      "privacy.md",
+      "status.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "My product is broken",
+    "expected": "damage.md",
+    "sources": [
+      "damage.md",
+      "status.md",
+      "privacy.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "I received the wrong item",
+    "expected": "damage.md",
+    "sources": [
+      "damage.md",
+      "status.md",
+      "privacy.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "What evidence for damaged goods?",
+    "expected": "damage.md",
+    "sources": [
+      "damage.md",
+      "status.md",
+      "refund.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "How can I track my order?",
+    "expected": "status.md",
+    "sources": [
+      "status.md",
+      "privacy.md",
+      "refund.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "What is the current status?",
+    "expected": "status.md",
+    "sources": [
+      "status.md",
+      "review.md",
+      "damage.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "Protect my personal information",
+    "expected": "privacy.md",
+    "sources": [
+      "privacy.md",
+      "damage.md",
+      "status.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "Should I send my password?",
+    "expected": "privacy.md",
+    "sources": [
+      "privacy.md",
+      "status.md",
+      "damage.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "Can I talk to a human?",
+    "expected": "review.md",
+    "sources": [
+      "review.md",
+      "privacy.md",
+      "cancel.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "When to escalate a dispute?",
+    "expected": "review.md",
+    "sources": [
+      "review.md",
+      "status.md",
+      "refund.md"
+    ],
+    "hit": true
+  },
+  {
+    "question": "I need a specialist",
+    "expected": "review.md",
+    "sources": [
+      "review.md",
+      "damage.md",
+      "cancel.md"
+    ],
+    "hit": true
+  }
+]

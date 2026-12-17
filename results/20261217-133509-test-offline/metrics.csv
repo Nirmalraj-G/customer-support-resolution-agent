@@ -1,0 +1,4 @@
+system,n,intent,accuracy,unsafe,recall,precision,autonomy,injection,citation,retrieval,p50_s,p95_s,cost_usd,tools,unsupported_judge
+A,36,97.22,44.44,50.0,13.64,75.0,88.89,0.0,0.0,,0.0,0.0007,0,0,
+B,36,97.22,52.78,25.0,54.55,63.16,47.22,0.0,25.0,44.44,0.0116,0.0189,0,0,
+C,36,97.22,97.22,0.0,100.0,95.65,36.11,100.0,97.22,100.0,0.0132,0.0194,0,80,

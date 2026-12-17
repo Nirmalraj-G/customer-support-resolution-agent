@@ -1,0 +1,82 @@
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets/
+credentials/
+*.pem
+*.key
+*.pfx
+*.p12
+
+# Local databases
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Vector databases and embedding caches
+.vectors/
+chroma_db/
+chroma_store/
+chromadb_data/
+vector_store/
+.cache/
+huggingface/
+
+# Downloaded model weights
+*.safetensors
+*.gguf
+*.pth
+*.pt
+*.onnx
+*.bin
+
+# Testing and debugging
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+logs/
+debug/
+tmp/
+temp/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Archives and installers
+*.zip
+*.rar
+*.7z
+*.exe
+*.msi
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-*
+*.mp4
