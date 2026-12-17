@@ -1,5 +1,7 @@
 # Customer Support Resolution Agent
 
+> **Local verification copy:** See [LOCAL-TEST.md](LOCAL-TEST.md) for the updated storefront and test orders. The original walkthrough below describes the earlier shared-database setup.
+
 ![Python](https://img.shields.io/badge/Python-3.12-275879) ![LangGraph](https://img.shields.io/badge/LangGraph-workflow-00675C) ![Streamlit](https://img.shields.io/badge/Streamlit-support_desk-AB541B)
 
 Relay helps shoppers track orders, request refunds and flag damaged products. A LangGraph workflow retrieves policy evidence, checks ownership in SQLite and records each decision. Python controls every simulated financial action.

@@ -6,9 +6,8 @@ def test_http():
     url='http://127.0.0.1:'+str(server.server_port)
     threading.Thread(target=server.serve_forever,daemon=True).start()
     client=urllib.request.build_opener(urllib.request.ProxyHandler({}),urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
-    original=shop.connect
     try:
-        with patch.object(shop,'ORIGIN',url),patch.object(shop,'connect',lambda:original(':memory:')):
+        with patch.object(shop,'ORIGIN',url),patch.object(shop,'LOCAL_SHARED_DB',False):
             assert b'Chat with us' in client.open(url,timeout=3).read()
             for msg,expected in [('Track my order','four-digit'),('1042','Delivered')]:
                 req=urllib.request.Request(url+'/message',json.dumps({'message':msg}).encode(),{'Origin':url})

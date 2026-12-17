@@ -9,8 +9,8 @@ class Key(BaseModel):
     customer_id:str=Field(pattern=r'^C-\d{4}$')
     order_id:int=Field(ge=1000,le=9999)
 
-def connect(path='support.db'):
-    db=sqlite3.connect(path,timeout=10)
+def connect(path='support.db', *, check_same_thread=True):
+    db=sqlite3.connect(path,timeout=10,check_same_thread=check_same_thread)
     db.row_factory=sqlite3.Row
     db.executescript("""
     CREATE TABLE IF NOT EXISTS customers(id TEXT PRIMARY KEY,name TEXT);

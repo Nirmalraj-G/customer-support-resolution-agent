@@ -17,12 +17,12 @@ aside{z-index:3;position:fixed;bottom:22px;right:24px;width:min(396px,calc(100vw
 <footer><span>Demo store &nbsp; · &nbsp; Signed in as Shopper 42</span><button onclick="showChat('Returns policy')">Returns policy ↗</button></footer></main>
 <button id="launch" onclick="showChat()"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v13H10l-6 4Z"/><path d="M8 10h8"/></svg>Chat with us</button>
 <aside hidden aria-label="Relay customer support"><header><b class="avatar">◈</b><div><b>Relay support</b><span>● &nbsp; Virtual assistant</span></div><button aria-label="New chat" title="New chat" onclick="resetChat()">↻</button><button id="close" aria-label="Close chat" onclick="hideChat()">×</button></header>
-<div id="log" role="log" aria-live="polite"></div><div id="choices"></div><form><input aria-label="Your message" placeholder="Ask about your order…" autocomplete="off" maxlength="800" required><button aria-label="Send">↑</button></form><small>Demo order 1042 · Please don’t share personal details</small></aside>
+<div id="log" role="log" aria-live="polite"></div><div id="choices"></div><form><input aria-label="Your message" placeholder="Ask about your order…" autocomplete="off" maxlength="800" required><button aria-label="Send">↑</button></form><small>Demo orders: type “my orders”. Sample data only.</small></aside>
 <script>
 const $=q=>document.querySelector(q), panel=$('aside'),log=$('#log'),input=$('input');
 let busy=false;
 function bubble(text,me=false){const el=document.createElement('div');el.className='bubble'+(me?' me':'');el.textContent=text;log.append(el);log.scrollTop=log.scrollHeight;return el}
-function choices(confirm){$('#choices').replaceChildren();for(const text of confirm?['Yes','No']:['Track my order','Request refund','Damaged item','Talk to a human']){const b=document.createElement('button');b.textContent=text;b.onclick=()=>send(text);$('#choices').append(b)}}
+function choices(confirm){$('#choices').replaceChildren();for(const text of confirm?['Yes','No']:['My orders','Track my order','Request refund','Cancel an order','Talk to a human']){const b=document.createElement('button');b.textContent=text;b.onclick=()=>send(text);$('#choices').append(b)}}
 function showChat(msg){panel.hidden=false;$('#launch').hidden=true;input.focus();if(msg)send(msg)}
 function hideChat(){panel.hidden=true;$('#launch').hidden=false;$('#launch').focus()}
 function resetChat(){if(!busy){log.replaceChildren();send('New chat')}}
